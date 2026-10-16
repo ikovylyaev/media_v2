@@ -54,6 +54,27 @@
 <script type="text/javascript">
       $(document).ready(function() {
         $("#loader").fadeOut(1000);
+
+        // Бургер-меню
+        $('.menu-toggle').on('click', function(e) {
+          e.stopPropagation();
+          $(this).toggleClass('active');
+          $('.main-nav').toggleClass('open');
+          $('.overlay').toggleClass('active');
+        });
+
+        $('.overlay').on('click', function() {
+          $('.menu-toggle').removeClass('active');
+          $('.main-nav').removeClass('open');
+          $(this).removeClass('active');
+        });
+
+        // Закрыть меню при клике на ссылку
+        $('.main-nav a').on('click', function() {
+          $('.menu-toggle').removeClass('active');
+          $('.main-nav').removeClass('open');
+          $('.overlay').removeClass('active');
+        });
       });
 </script>
 

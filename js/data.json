@@ -3163,7 +3163,50 @@
         56.950194 
       ],
       "id": 237
+    },
+    {
+      "year": "2026",
+      "month": "07",
+      "day": "28",
+      "name": "Волгоград",
+      "link": "https://disk.yandex.ru/d/XzLhPZ3tdCZ2qw",
+      "date": "28.07.2026",
+      "common": false,
+      "coordinates": [
+        44.537419,
+        48.742281
+      ],
+      "id": 238
+    },
+    {
+      "year": "2026",
+      "month": "02",
+      "day": "07",
+      "name": "Малые Черти",
+      "link": "https://disk.yandex.ru/d/1Vj7KBIfcu9Tkw",
+      "date": "07.02.2026",
+      "common": false,
+      "coordinates": [
+        60.340344,
+        56.950194 
+      ],
+      "id": 239
+    },
+    {
+      "year": "2026",
+      "month": "04",
+      "day": "28",
+      "name": "Смоленск",
+      "link": "https://disk.yandex.ru/d/n1iZM421rSjeug",
+      "date": "28.04.2026",
+      "common": false,
+      "coordinates": [
+        32.054386,
+        54.788764
+      ],
+      "id": 240
     }
+    
   ],
   "video": [
     {

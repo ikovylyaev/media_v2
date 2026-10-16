@@ -8,9 +8,14 @@ title: kovylyaevmedia repo
   <div class="header-inner-main">
     <div class="logo">
       <a href="/" class="navbar-brand">
-        <img src="{{ site.url }}/img/media_dark.svg" style="height: 48px;">
+        <img src="{{ site.url }}/img/media_dark.svg">
       </a>
     </div>
+    <button class="menu-toggle" aria-label="Меню">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
     <nav class="main-nav">
       <ul>
         <li><a href="/" class="nav-link active">карта</a></li>
@@ -20,6 +25,8 @@ title: kovylyaevmedia repo
     </nav>
   </div>
 </header>
+
+<div class="overlay"></div>
 
 <!-- Карта на всю ширину -->
 <div class="map-wrapper">
@@ -34,6 +41,16 @@ title: kovylyaevmedia repo
   <div class="media-list" id="media-list"></div>
 </div>
 
+<!-- Футер поверх карты -->
+<footer class="main-footer mb-0">
+  <nav class="footer-nav">
+    <ul>
+      <li><a href="{{site.url}}/terms" class="nav-link">правила</a></li>
+      <li><a href="{{site.url}}/privacy" class="nav-link">конфиденциальность</a></li>
+    </ul>
+  </nav>
+</footer>
+
 <!-- Leaflet CDN -->
 <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
 <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
@@ -46,10 +63,9 @@ title: kovylyaevmedia repo
       zoomControl: false // Отключаем стандартный контроль масштаба
     }).setView([56.8389, 60.6057], 12);
 
-    // Добавление слоя карты без копирайта
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png', {
-      attribution: ' ', // Убираем копирайт
-      subdomains: 'abcd',
+    // Добавление слоя карты
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       maxZoom: 19
     }).addTo(map);
 
@@ -113,11 +129,13 @@ title: kovylyaevmedia repo
           const title = item.type === 'photo' ? item.name : item.title;
           const date = item.date;
           const imgSrc = item.type === 'photo' ? `/img/photo/${item.id}.png` : `/img/title/${item.number}.png`;
+          const link = item.type === 'photo' ? item.link : item.video; 
 
           markerCard.innerHTML = `
             <img src="${imgSrc}" alt="${title}">
             <div class="media-title">${title}</div>
             <div class="media-date">${date}</div>
+            <a href="${link}" target="blank" class="link">Посмотреть</a>
           `;
 
           // Позиционирование карточки рядом с маркером

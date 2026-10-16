@@ -7,9 +7,14 @@ permalink: "/photo/"
   <div class="header-inner">
     <div class="logo">
       <a href="/" class="navbar-brand">
-        <img src="{{ site.url }}/img/media_dark.svg" style="height: 48px;">
+        <img src="{{ site.url }}/img/media_dark.svg">
       </a>
     </div>
+    <button class="menu-toggle" aria-label="Меню">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
     <nav class="main-nav">
       <ul>
         <li><a href="/" class="nav-link">карта</a></li>
@@ -19,6 +24,8 @@ permalink: "/photo/"
     </nav>
   </div>
 </header>
+
+<div class="overlay"></div>
 
 <main class="photo-gallery">
   <div class="photo-grid row gap-2" id="photo-grid"></div>

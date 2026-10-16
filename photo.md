@@ -15,16 +15,16 @@ permalink: "/photo/"
       <span></span>
       <span></span>
     </button>
-    <nav class="main-nav">
-      <ul>
-        <li><a href="/" class="nav-link">карта</a></li>
-        <li><a href="/photo" class="nav-link active">фото</a></li>
-        <li><a href="/video" class="nav-link">видео</a></li>
-      </ul>
-    </nav>
   </div>
 </header>
 
+<nav class="main-nav">
+  <ul>
+    <li><a href="/" class="nav-link">карта</a></li>
+    <li><a href="/photo" class="nav-link active">фото</a></li>
+    <li><a href="/video" class="nav-link">видео</a></li>
+  </ul>
+</nav>
 <div class="overlay"></div>
 
 <main class="photo-gallery">
@@ -37,14 +37,9 @@ permalink: "/photo/"
       .then(response => response.json())
       .then(data => {
         const photoGrid = document.getElementById('photo-grid');
-
-        // Очистка контейнера перед заполнением
         photoGrid.innerHTML = '';
+        const photos = data.photo.reverse();
 
-        // Используем данные из data.photo и сортируем в обратном порядке
-        const photos = data.photo.reverse(); // <-- Добавляем reverse()
-
-        // Заполнение галереи фотографиями
         photos.forEach(photo => {
           const photoCard = document.createElement('div');
           photoCard.className = 'col-xl-2 col-md-3 col-sm-4 col-6 mb-3';

@@ -15,16 +15,16 @@ permalink: "/video/"
       <span></span>
       <span></span>
     </button>
-    <nav class="main-nav">
-      <ul>
-        <li><a href="/" class="nav-link">карта</a></li>
-        <li><a href="/photo" class="nav-link">фото</a></li>
-        <li><a href="/video" class="nav-link active">видео</a></li>
-      </ul>
-    </nav>
   </div>
 </header>
 
+<nav class="main-nav">
+  <ul>
+    <li><a href="/" class="nav-link">карта</a></li>
+    <li><a href="/photo" class="nav-link">фото</a></li>
+    <li><a href="/video" class="nav-link active">видео</a></li>
+  </ul>
+</nav>
 <div class="overlay"></div>
 
 <main class="photo-gallery">
@@ -37,14 +37,9 @@ permalink: "/video/"
       .then(response => response.json())
       .then(data => {
         const videoGrid = document.getElementById('video-grid');
-
-        // Очистка контейнера перед заполнением
         videoGrid.innerHTML = '';
-
-        // Используем данные из data.video и сортируем в обратном порядке
         const videos = data.video.reverse();
 
-        // Заполнение галереи видео
         videos.forEach(video => {
           const videoCard = document.createElement('div');
           videoCard.className = 'col-xl-2 col-md-3 col-sm-4 col-6 mb-3';

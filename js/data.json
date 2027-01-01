@@ -3205,6 +3205,34 @@
         54.788764
       ],
       "id": 240
+    },
+    {
+      "year": "2026",
+      "month": "12",
+      "day": "25",
+      "name": "Санкт-Петербург",
+      "link": "https://disk.yandex.ru/d/DqVxTSz14Xyp-Q",
+      "date": "25.12.2026",
+      "common": false,
+      "coordinates": [
+        30.316149,
+        59.939683 
+      ],
+      "id": 241
+    },
+    {
+      "year": "2026",
+      "month": "12",
+      "day": "31",
+      "name": "Малые Черти",
+      "link": "https://disk.yandex.ru/d/GqQyqcxLRGtvkA",
+      "date": "31.12.2026",
+      "common": false,
+      "coordinates": [
+        60.341005,
+        56.950166 
+      ],
+      "id": 242
     }
     
   ],

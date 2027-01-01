@@ -15,16 +15,16 @@ permalink: "/video/"
       <span></span>
       <span></span>
     </button>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="/" class="nav-link">карта</a></li>
+        <li><a href="/photo" class="nav-link">фото</a></li>
+        <li><a href="/video" class="nav-link active">видео</a></li>
+      </ul>
+    </nav>
   </div>
 </header>
 
-<nav class="main-nav">
-  <ul>
-    <li><a href="/" class="nav-link">карта</a></li>
-    <li><a href="/photo" class="nav-link">фото</a></li>
-    <li><a href="/video" class="nav-link active">видео</a></li>
-  </ul>
-</nav>
 <div class="overlay"></div>
 
 <main class="photo-gallery">
